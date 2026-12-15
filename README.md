@@ -1,10 +1,7 @@
 ```text
-                    jesse@github
-     _  ____        ------------
-    | ||  _ \       OS       macOS · iOS · Android
- _  | || |_) |      Langs    Rust · TypeScript · Dart
-| |_| ||  __/       Stack    Flutter · React Native · Astro
- \___/ |_|          Editor   VS Code
-                    Now      building a cross-platform desktop app
-                    Blog     https://badpinkman.github.io
+     _                        badpinkman@github
+    | | ___  ___ ___  ___     -----------------
+ _  | |/ _ \/ __/ __|/ _ \    OS       macOS
+| |_| |  __/\__ \__ \  __/    Shell    zsh
+ \___/ \___||___/___/\___|    Langs    Rust · TypeScript · Dart · Swift
 ```
